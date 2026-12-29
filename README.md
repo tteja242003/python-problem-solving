@@ -5,10 +5,10 @@ My journey of learning problem solving with Python, one problem at a time.
 This repo has my Python practice problems. I add new solutions as I learn.
 
 ## Topics Covered
-- Conditional statements (`if`, `if-else`)
+- Conditional statements - ✅
+- Loops - ⏳
 
-## Structure
-- `conditionals_statements/`: problems using `if` and `if-else`
+
 
 ## How to Run
 ```bash
